@@ -12,7 +12,7 @@ Define a custom naming convention, load a batch of audio files, fill in the labe
 
 🟢 Wwise Session Analysis Tool
 Profiler Performance & Loudness Analysis
-Load a .txt export from the Audiokinetic Wwise Profiler and get instant aggregated metrics across the full session. Three analysis modes: Fast Analysis (CPU, voices, RAM, streaming), QA Audit (configurable hard limits with colour-coded verdict), and Loudness Check (ITU-R BS.1770 approximation).
+Load a .txt export from the Audiokinetic Wwise Profiler and see the whole session on one screen: CPU, voices, memory, streaming and level over time, each value checked against your own limits, with the exact moment where a limit is exceeded. Add a .bnk to check the media budget, compare two sessions before and after a change, and read an estimate of the integrated loudness (ITU-R BS.1770 gating).
 
 🟣 ASWG-R001 Loudness Compliance Tool
 PlayStation Studios ASWG-R001 Compliance Checker
@@ -26,8 +26,9 @@ All tools run in any modern browser. The SFX Renamer uses the File System Access
 Tech stack
 
 Vanilla HTML + CSS + JavaScript
-JetBrains Mono (Google Fonts)
-Tabler Icons (Wwise and ASWG tools)
+JetBrains Mono (Google Fonts — SFX Renamer and ASWG tools)
+Barlow (embedded — Wwise tool)
+Tabler Icons (ASWG tool)
 JSZip (SFX Renamer — Firefox fallback only)
 
 
